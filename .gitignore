@@ -1,0 +1,28 @@
+# Entorno virtual de Python
+venv/
+.venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Reportes generados (no versionar, se generan en cada ejecución)
+reports/*.html
+reports/failures/
+
+# Pytest
+.pytest_cache/
+.cache/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
